@@ -1,0 +1,4 @@
+"File_Name","Mouse_ID","Group","CHAN","Strain","Sex","Age","Treatment","Diet","Notes"
+"mouse_1.csv","Mouse_1","Control","Unknown",NA,NA,NA,NA,NA,NA
+"mouse_2.csv","Mouse_2","Treatment","Unknown",NA,NA,NA,NA,NA,NA
+"mouse_3.csv","Mouse_3","Control","Unknown",NA,NA,NA,NA,NA,NA

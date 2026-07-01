@@ -1,0 +1,46 @@
+Package: clams
+Type: Package
+Title: Comprehensive Analysis of CLAMS Metabolic Data
+Version: 1.0.0
+Authors@R: c(
+    person("Junqing", "Hu", 
+           email = "hujunqing@swjtu.edu.cn", 
+           role = c("aut", "cre"))
+    )
+Description: A complete pipeline for analyzing Comprehensive Lab Animal 
+    Monitoring System (CLAMS) metabolic data with circadian alignment, 
+    paired statistics, and publication-ready visualizations.
+License: MIT + file LICENSE
+URL: https://github.com/hujkitchen/clams
+BugReports: https://github.com/hujkitchen/clams/issues
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Imports:
+    broom,
+    cli,
+    cowplot,
+    ggplot2,
+    ggpubr,
+    ggsci,
+    gridExtra,
+    lubridate,
+    openxlsx,
+    purrr,
+    readr,
+    rstatix,
+    scales,
+    stats,
+    tibble,
+    tidyr,
+    utils,
+    viridis,
+    zoo
+Depends:
+    R (>= 4.0.0)
+Suggests:
+    knitr,
+    rmarkdown,
+    testthat (>= 3.0.0),
+    yaml
+VignetteBuilder: knitr
